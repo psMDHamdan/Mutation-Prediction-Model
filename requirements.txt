@@ -1,0 +1,7 @@
+torch
+transformers
+biopython
+scikit-learn
+tqdm
+pandas
+requests
