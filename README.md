@@ -39,6 +39,14 @@ Provides production-grade metrics guaranteeing biological viablity against funda
 
 ## 📊 Production-Ready Validation Suite
 
+<div align="center">
+  <img src="ha.png" alt="HA Mutation Benchmark" width="600"/>
+</div>
+
+*(Above: The advanced tracking confusion matrix illustrating the ESM-2 model's 20x20 amino acid substitution mapping logic against live 2023+ viral strains.)*
+
+**📦 Pre-Trained Weights Available:** The fully fine-tuned 10-epoch PyTorch ESM-2 model is available natively in this repository as `best_model.pt`. No retraining required!
+
 This system doesn't just report "accuracy"—it proves statistical significance over randomized background frequencies by enforcing the following evaluations seamlessly inside `Colab_Autonomous.ipynb`:
 
 1. **Baseline Confrontation (PSSM & Frequencies)**
